@@ -28,7 +28,7 @@ requirements:
     - if: unix
       then:
         - make
-        - pkg-config
+        - pkgconf
       else: ninja
     # Unknown why, but necessary in build deps
     - protobuf-c
@@ -56,7 +56,7 @@ requirements:
     - openssl
     - pcre2
     - pixman
-    - pkg-config
+    - pkgconf
     - postgresql
     - proj
     - protobuf-c
