@@ -13,7 +13,7 @@ source:
   sha256: e908e76b65541042042e9c5e4ae16a131f064cf6d3c76e9542c89b25158968c9
 
 build:
-  number: 5
+  number: 6
 
 requirements:
   build:
@@ -28,7 +28,7 @@ requirements:
     - if: unix
       then:
         - make
-        - pkg-config
+        - pkgconf
       else: ninja
     # Unknown why, but necessary in build deps
     - protobuf-c
@@ -56,7 +56,7 @@ requirements:
     - openssl
     - pcre2
     - pixman
-    - pkg-config
+    - pkgconf
     - postgresql
     - proj
     - protobuf-c
